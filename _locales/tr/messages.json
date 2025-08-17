@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "Uzantı açıklaması",
+      "message": "En Güçlü WhatsApp™ Çözümüyle Etkinizi Maksimize Edin! Gizlilik, Kişi Kaydetme, Yayın ve Sorunsuz Entegrasyonlar."
+   },
+   "extensionName": {
+      "description": "Uzantı adı",
+      "message": "WAWCD: Spadasoft'un WhatsApp™ CRM'i"
+   },
+   "greeting": {
+      "description": "Selamlama mesajı",
+      "message": "Merhaba, benim adım $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "Ahmet Yılmaz"
+         }
+      }
+   },
+   "hello": {
+      "description": "Yer tutucu örneği",
+      "message": "Merhaba $1"
+   },
+   "loading": {
+      "message": "Yükleniyor..."
+   },
+   "toggleTheme": {
+      "message": "Temayı değiştir"
+   }
+}

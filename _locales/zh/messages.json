@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "扩展描述",
+      "message": "使用最强大的WhatsApp™解决方案最大化您的影响力！隐私、联系人保存、广播和无缝集成。"
+   },
+   "extensionName": {
+      "description": "扩展名称",
+      "message": "WAWCD: Spadasoft的WhatsApp™ CRM"
+   },
+   "greeting": {
+      "description": "问候消息",
+      "message": "你好，我的名字是$NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "张三"
+         }
+      }
+   },
+   "hello": {
+      "description": "占位符示例",
+      "message": "你好 $1"
+   },
+   "loading": {
+      "message": "加载中..."
+   },
+   "toggleTheme": {
+      "message": "切换主题"
+   }
+}

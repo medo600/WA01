@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "ایکسٹینشن کی تفصیل",
+      "message": "سب سے طاقتور WhatsApp™ حل کے ساتھ اپنے اثر کو بڑھائیں! رازداری، رابطہ محفوظ کرنے والا، براڈکاسٹنگ، اور بے عیب انضمام۔"
+   },
+   "extensionName": {
+      "description": "ایکسٹینشن کا نام",
+      "message": "WAWCD: Spadasoft کی جانب سے WhatsApp™ CRM"
+   },
+   "greeting": {
+      "description": "سلام کا پیغام",
+      "message": "ہیلو، میرا نام ہے $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "جان ڈو"
+         }
+      }
+   },
+   "hello": {
+      "description": "پلیس ہولڈر مثال",
+      "message": "ہیلو $1"
+   },
+   "loading": {
+      "message": "لوڈ ہو رہا ہے..."
+   },
+   "toggleTheme": {
+      "message": "تھیم تبدیل کریں"
+   }
+}

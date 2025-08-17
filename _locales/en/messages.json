@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "Extension description",
+      "message": "Maximize Your Impact with the Most Powerful WhatsApp™ Solution! Privacy, Contact Saver, Broadcasting, and seamless Integrations."
+   },
+   "extensionName": {
+      "description": "Extension name",
+      "message": "WAWCD: WhatsApp™ CRM by Spadasoft"
+   },
+   "greeting": {
+      "description": "Greeting message",
+      "message": "Hello, My name is $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "John Doe"
+         }
+      }
+   },
+   "hello": {
+      "description": "Placeholder example",
+      "message": "Hello $1"
+   },
+   "loading": {
+      "message": "Loading..."
+   },
+   "toggleTheme": {
+      "message": "Toggle theme"
+   }
+}

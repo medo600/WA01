@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "תיאור התוסף",
+      "message": "מקסם את ההשפעה שלך עם פתרון WhatsApp™ החזק ביותר! פרטיות, שומר אנשי קשר, שידור ושילובים חלקים."
+   },
+   "extensionName": {
+      "description": "שם התוסף",
+      "message": "WAWCD: WhatsApp™ CRM מאת Spadasoft"
+   },
+   "greeting": {
+      "description": "הודעת ברכה",
+      "message": "שלום, שמי $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "John Doe"
+         }
+      }
+   },
+   "hello": {
+      "description": "דוגמה לממלא מקום",
+      "message": "שלום $1"
+   },
+   "loading": {
+      "message": "טוען..."
+   },
+   "toggleTheme": {
+      "message": "החלף ערכת נושא"
+   }
+}

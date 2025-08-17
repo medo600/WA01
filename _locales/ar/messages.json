@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "وصف الإضافة",
+      "message": "قم بزيادة تأثيرك إلى أقصى حد مع أقوى حلول WhatsApp™! الخصوصية وحفظ جهات الاتصال والبث والتكامل السلس."
+   },
+   "extensionName": {
+      "description": "اسم الإضافة",
+      "message": "WAWCD: نظام إدارة علاقات العملاء WhatsApp™ من Spadasoft"
+   },
+   "greeting": {
+      "description": "رسالة التحية",
+      "message": "مرحباً، اسمي $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "جون دو"
+         }
+      }
+   },
+   "hello": {
+      "description": "مثال على علامة الموضع",
+      "message": "مرحباً $1"
+   },
+   "loading": {
+      "message": "جارٍ التحميل..."
+   },
+   "toggleTheme": {
+      "message": "تبديل السمة"
+   }
+}

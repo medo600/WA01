@@ -1,0 +1,46 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.png",
+         "16": "icon16.png",
+         "32": "icon32.png",
+         "48": "icon48.png"
+      }
+   },
+   "background": {
+      "service_worker": "background.iife.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "css": [ "content.css" ],
+      "js": [ "content/index.js" ],
+      "matches": [ "https://web.whatsapp.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "content/wawcd.js" ],
+      "matches": [ "https://*.wawcd.com/*" ],
+      "run_at": "document_end"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "host_permissions": [ "https://web.whatsapp.com/*", "https://api.hubapi.com/*" ],
+   "icons": {
+      "128": "icon128.png",
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnrTPt3Zjk17wvi37+n7Z1I20DZ5TSl4XLFXpipti3mtwDoEvdoWXo/QSDAZk3d5WIklKKizzArXEqkc1nwFdvX4FDco4fp+WHTQW2iJ4pIGomT1+AaD1KrSQzVxMzMBjjEwz7n/AdH8p3u/2QCTqiQqF7Nc3LuSQSzHzOyL7uF04qKNrJD/cEo06N1jBHfZu/hzPN9yOR83QZ5wXNA1T9MvdIl5GuUINR2CwtrW/1y9fMirPPBDKowHyIUzTxMlmtBDW7ab0GOrrjD26Bf/LLeYDyS/fbIg8H7ug0UV1YlTRq5TdqUEQqlIwRpX5F+9seEFZ9ta5mu2xGWWPbQtQgwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extensionName__",
+   "permissions": [ "alarms", "storage", "tabs" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.5.4",
+   "web_accessible_resources": [ {
+      "matches": [ "https://web.whatsapp.com/*" ],
+      "resources": [ "*.js", "*.css", "*.svg", "icon-128.png", "icon-34.png", "content-ui/index.iife.js", "content-ui/styles.css" ]
+   }, {
+      "matches": [ "https://*.wawcd.com/*" ],
+      "resources": [ "*.js" ]
+   } ]
+}

@@ -1,0 +1,30 @@
+{
+   "extensionDescription": {
+      "description": "Описание расширения",
+      "message": "Максимизируйте свое влияние с помощью самого мощного решения WhatsApp™! Конфиденциальность, сохранение контактов, рассылка и бесшовная интеграция."
+   },
+   "extensionName": {
+      "description": "Название расширения",
+      "message": "WAWCD: WhatsApp™ CRM от Spadasoft"
+   },
+   "greeting": {
+      "description": "Приветственное сообщение",
+      "message": "Здравствуйте, меня зовут $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "John Doe"
+         }
+      }
+   },
+   "hello": {
+      "description": "Пример заполнителя",
+      "message": "Здравствуйте, $1"
+   },
+   "loading": {
+      "message": "Загрузка..."
+   },
+   "toggleTheme": {
+      "message": "Переключить тему"
+   }
+}
